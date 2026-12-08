@@ -1,0 +1,4 @@
+ALTER TABLE public.generations ADD COLUMN api_source text NOT NULL DEFAULT 'A' CHECK (api_source IN ('A','B')), ADD COLUMN submission_payload jsonb;
+CREATE OR REPLACE FUNCTION public.refund_generation(_id uuid, _error text) RETURNS boolean LANGUAGE plpgsql SECURITY DEFINER SET search_path = public AS $$ DECLARE g public.generations; BEGIN SELECT * INTO g FROM public.generations WHERE id = _id FOR UPDATE; IF NOT FOUND THEN RETURN false; END IF; IF NOT g.refunded THEN PERFORM public.add_credits(g.user_id, g.cost); END IF; UPDATE public.generations SET refunded = true, status = 'failed', error = _error, updated_at = now() WHERE id = _id; RETURN true; END $$;
+REVOKE ALL ON FUNCTION public.refund_generation(uuid,text) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.refund_generation(uuid,text) TO service_role;

@@ -1,0 +1,3 @@
+- Only apply 00-new-database.sql to a new empty project; never replay it on a database with users. Why: update code without destroying data.
+- Keep runtime secrets in the server's shared .env, outside release folders, and install only later migrations on updates. Why: releases must retain identities, balances and credentials.
+- Assign owner by explicitly validated profile UUID, never by registration order. Why: public signups must not gain ownership.

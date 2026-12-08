@@ -1,0 +1,1 @@
+ALTER TABLE public.settings ADD COLUMN announcement_text text NOT NULL DEFAULT '', ADD COLUMN announcement_enabled boolean NOT NULL DEFAULT false;

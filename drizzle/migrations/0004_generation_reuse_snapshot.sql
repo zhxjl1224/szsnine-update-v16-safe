@@ -1,0 +1,4 @@
+ALTER TABLE public.generations ADD COLUMN reuse_snapshot jsonb;
+CREATE POLICY "task_reference_owner_read" ON storage.objects FOR SELECT TO authenticated USING (bucket_id = 'task-references' AND (storage.foldername(name))[1] = auth.uid()::text);
+CREATE POLICY "task_reference_owner_insert" ON storage.objects FOR INSERT TO authenticated WITH CHECK (bucket_id = 'task-references' AND (storage.foldername(name))[1] = auth.uid()::text);
+CREATE POLICY "task_reference_owner_delete" ON storage.objects FOR DELETE TO authenticated USING (bucket_id = 'task-references' AND (storage.foldername(name))[1] = auth.uid()::text);

@@ -1,0 +1,12 @@
+CREATE TABLE public.admin_alerts (id uuid PRIMARY KEY DEFAULT gen_random_uuid(), channel text NOT NULL, kind text NOT NULL, message text NOT NULL, created_at timestamptz NOT NULL DEFAULT now(), resolved_at timestamptz);
+GRANT SELECT ON public.admin_alerts TO authenticated;
+GRANT ALL ON public.admin_alerts TO service_role;
+ALTER TABLE public.admin_alerts ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Admins read alerts" ON public.admin_alerts FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'));
+CREATE TABLE public.channel_settings (channel text PRIMARY KEY, url text NOT NULL DEFAULT '', low_balance numeric NOT NULL DEFAULT 100, updated_at timestamptz NOT NULL DEFAULT now());
+GRANT SELECT, INSERT, UPDATE ON public.channel_settings TO authenticated;
+GRANT ALL ON public.channel_settings TO service_role;
+ALTER TABLE public.channel_settings ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Admins read channel settings" ON public.channel_settings FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admins add channel settings" ON public.channel_settings FOR INSERT TO authenticated WITH CHECK (public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admins edit channel settings" ON public.channel_settings FOR UPDATE TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'));

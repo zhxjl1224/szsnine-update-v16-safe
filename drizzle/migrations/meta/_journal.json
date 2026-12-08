@@ -1,0 +1,237 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794029639985,
+      "tag": "0000_szsnine_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794032575590,
+      "tag": "0001_username_registration",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794047161116,
+      "tag": "0002_video_api_sources",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1794114289186,
+      "tag": "0003_channel_c_source_and_private_references",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1794177034340,
+      "tag": "0004_generation_reuse_snapshot",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1794177819866,
+      "tag": "0005_add_top_announcement",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1794748393089,
+      "tag": "0006_lock_completed_admin_bootstrap",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1794759236441,
+      "tag": "0007_model_reviews",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1794759962461,
+      "tag": "0008_model_reviews_priced_at",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1794775541268,
+      "tag": "0009_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1794786911604,
+      "tag": "0010_admin_model_change_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1794847922850,
+      "tag": "0011_ai_label_preference",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1794935671978,
+      "tag": "0012_expired_media_lookup",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1794935934230,
+      "tag": "0013_video_cache_purge",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1794936822674,
+      "tag": "0014_api_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1794937535547,
+      "tag": "0015_api_keys_reveal",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1794938652447,
+      "tag": "0016_announcement_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1794938720336,
+      "tag": "0017_user_bans",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1794939515362,
+      "tag": "0018_admin_alerts_channel_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1794939852347,
+      "tag": "0019_admin_alerts_handled",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1794940742012,
+      "tag": "0020_redeem_code_batches",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1794943104821,
+      "tag": "0021_wait_game_scores",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1794943658508,
+      "tag": "0022_profile_vip",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1794944377028,
+      "tag": "0023_game_exclude_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1794945266032,
+      "tag": "0024_admin_login_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1794947691768,
+      "tag": "0025_redeem_code_archive_receipts",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1794948611279,
+      "tag": "0026_atomic_card_batch_edit",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1794949127842,
+      "tag": "0027_redeem_code_returns_receipt",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1794949179549,
+      "tag": "0028_redeem_codes_user_receipts_read",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1794985949313,
+      "tag": "0029_video_cache_full_task_retention",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1795016503365,
+      "tag": "0030_settings_read_single_row",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1795961768488,
+      "tag": "0031_channel_b_manual_balance",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1796004508817,
+      "tag": "0032_allow_muse_video_tasks",
+      "breakpoints": true
+    }
+  ]
+}

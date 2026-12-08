@@ -1,0 +1,1 @@
+ALTER TABLE public.admin_alerts ADD COLUMN handled_at timestamptz;

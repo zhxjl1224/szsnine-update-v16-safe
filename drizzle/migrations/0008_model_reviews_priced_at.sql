@@ -1,0 +1,1 @@
+ALTER TABLE public.model_reviews ADD COLUMN IF NOT EXISTS priced_at timestamptz;
